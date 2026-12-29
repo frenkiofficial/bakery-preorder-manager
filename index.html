@@ -1,0 +1,19 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bakery Preorder Manager</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Bakery Preorder Manager</h1><p>Crumb &amp; Craft Bakery — today's cake, bread and pastry preorders in pickup order, with deposits, balances due at the counter, and a clear bake list so nothing is missed.</p></div>
+<div class="actions"><button class="primary" id="addBtn">Add sample preorder</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Preorders today</span><strong id="statOrders">–</strong></div>
+<div class="card"><span>Order value</span><strong id="statRevenue">–</strong></div>
+<div class="card"><span>Balance still due</span><strong id="statUnpaid">–</strong></div>
+<div class="card"><span>Ready for pickup</span><strong id="statReady">–</strong></div>
+<div class="card"><span>Still to bake</span><strong id="statBake">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search customer, order, or item…"></section>
+<main>
+<section class="panel"><h2>Today's preorders</h2><p class="meta" id="listMeta"></p><div id="list"></div></section>
+<section><aside class="panel"><h2 id="detailTitle">Order detail</h2><div id="detail"></div><p id="note" class="note"></p></aside>
+<aside class="panel"><h2>How deposits work here</h2><p class="meta">Celebration cakes and tarts take a 50% deposit when ordered; the rest is due at pickup. The "Balance still due" total is every order's price minus what has already been paid, so the counter knows exactly what to collect.</p></aside></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
